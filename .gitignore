@@ -1,0 +1,24 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test caches
+.pytest_cache/
+
+# Local JSONL audit logs
+*.jsonl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging & build artifacts
+build/
+dist/
+*.egg-info/
+
+# OS & IDE clutter
+.DS_Store
+Thumbs.db
